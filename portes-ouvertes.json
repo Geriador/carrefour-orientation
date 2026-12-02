@@ -1,7 +1,7 @@
 {
  "type": "carrefour-portes-ouvertes",
  "version": 1,
- "cree": "2026-11-25T16:05:02.843Z",
+ "cree": "2026-12-02T08:13:38.653Z",
  "dates": [
   {
    "id": "pmv7qrwtd",
@@ -134,14 +134,18 @@
    "etab": 112,
    "nom": null,
    "date": "2026-12-07",
+   "heure": null,
+   "note": "Mini-stages sur inscription — Inscription auprès du secrétariat",
+   "adr": null,
+   "v": null,
+   "geo": null,
    "per": {
     "du": "2026-12-07",
     "au": "2027-04-16",
     "js": [],
     "h1": null,
     "h2": null
-   },
-   "note": "Mini-stages sur inscription — Inscription auprès du secrétariat"
+   }
   },
   {
    "id": "pmw9i0tkt",
@@ -196,10 +200,37 @@
    }
   },
   {
+   "id": "pmx5umrkf",
+   "etab": 67,
+   "nom": null,
+   "date": "2027-01-04",
+   "per": {
+    "du": "2027-01-04",
+    "au": "2027-04-13",
+    "js": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "h1": null,
+    "h2": null
+   },
+   "note": "Mini-stages sur inscription — Inscriptions auprès du secrétariat"
+  },
+  {
    "id": "pmwwbdrqi",
    "etab": null,
    "nom": "AgroCampus CFA La Germinière",
    "date": "2027-01-06",
+   "heure": null,
+   "note": "Mini-stages sur inscription — Inscription auprès du secrétariat",
+   "adr": "Rouillon",
+   "v": "Rouillon",
+   "geo": [
+    47.99559,
+    0.14141
+   ],
    "per": {
     "du": "2027-01-06",
     "au": "2027-04-14",
@@ -208,14 +239,7 @@
     ],
     "h1": "09:00",
     "h2": "16:10"
-   },
-   "note": "Mini-stages sur inscription — Inscription auprès du secrétariat",
-   "adr": "Rouillon",
-   "v": "Rouillon",
-   "geo": [
-    47.99559,
-    0.14141
-   ]
+   }
   },
   {
    "id": "pmwcmm1j0",
@@ -251,7 +275,6 @@
    "id": "pmwwbbdyb",
    "etab": null,
    "nom": "Lycée Professionnel et Technologique Notre-Dame de Nazareth",
-   "date": "2027-01-23",
    "j": [
     {
      "d": "2027-01-23",
@@ -264,6 +287,8 @@
      "h2": "13:00"
     }
    ],
+   "date": "2027-01-23",
+   "heure": null,
    "note": "Portes ouvertes",
    "adr": "20 Rue de l'Arbalète 14440 Douvres-la-Délivrande",
    "v": "Douvres-la-Délivrande",
@@ -299,7 +324,6 @@
    "id": "pmwwb9glb",
    "etab": 112,
    "nom": null,
-   "date": "2027-01-29",
    "j": [
     {
      "d": "2027-01-29",
@@ -312,7 +336,12 @@
      "h2": "12:00"
     }
    ],
-   "note": "Portes ouvertes"
+   "date": "2027-01-29",
+   "heure": null,
+   "note": "Portes ouvertes",
+   "adr": null,
+   "v": null,
+   "geo": null
   },
   {
    "id": "pmw9ibtmo",
@@ -344,7 +373,6 @@
    "id": "pmwwb6ln9",
    "etab": null,
    "nom": "Pôle Formation UIMM Grand Ouest Normandie",
-   "date": "2027-02-06",
    "j": [
     {
      "d": "2027-02-06",
@@ -362,6 +390,8 @@
      "h2": "13:00"
     }
    ],
+   "date": "2027-02-06",
+   "heure": null,
    "note": "Portes ouvertes",
    "adr": "12 Rue Professeur Joseph Rousselot 14000 Caen",
    "v": "Caen",
