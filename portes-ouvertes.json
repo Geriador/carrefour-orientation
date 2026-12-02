@@ -1,7 +1,7 @@
 {
  "type": "carrefour-portes-ouvertes",
  "version": 1,
- "cree": "2026-12-02T08:13:38.653Z",
+ "cree": "2026-12-02T09:34:45.814Z",
  "dates": [
   {
    "id": "pmv7qrwtd",
@@ -176,6 +176,26 @@
    "geo": [
     49.04395,
     -1.4555
+   ]
+  },
+  {
+   "id": "pmx5xfrre",
+   "etab": null,
+   "nom": "Lycée professionnel Antoine-Laurent de Lavoisier",
+   "date": "2027-01-01",
+   "per": {
+    "du": "2027-01-01",
+    "au": "2027-04-30",
+    "js": [],
+    "h1": null,
+    "h2": null
+   },
+   "note": "Mini-stages sur inscription — Inscriptions auprès du secrétariat",
+   "adr": "51 Rue des Moteaux 76620 Le Havre",
+   "v": "Le Havre",
+   "geo": [
+    49.52614,
+    0.09858
    ]
   },
   {
@@ -420,6 +440,66 @@
     49.61208,
     0.76572
    ]
+  },
+  {
+   "id": "pmx5xfrrd",
+   "etab": null,
+   "nom": "Lycée professionnel Antoine-Laurent de Lavoisier",
+   "date": "2027-02-13",
+   "j": [
+    {
+     "d": "2027-02-13",
+     "h1": "09:00",
+     "h2": "12:00",
+     "h3": "14:00",
+     "h4": "17:00"
+    }
+   ],
+   "note": "Portes ouvertes",
+   "adr": "51 Rue des Moteaux 76620 Le Havre",
+   "v": "Le Havre",
+   "geo": [
+    49.52614,
+    0.09858
+   ]
+  },
+  {
+   "id": "pmx5xiqh7",
+   "etab": 96,
+   "nom": null,
+   "date": "2027-02-15",
+   "j": [
+    {
+     "d": "2027-02-15",
+     "h1": null,
+     "h2": null
+    },
+    {
+     "d": "2027-03-15",
+     "h1": null,
+     "h2": null
+    }
+   ],
+   "note": "Mini-stages sur inscription — Inscriptions auprès du secrétariat ; Bac pro ou CAP"
+  },
+  {
+   "id": "pmx5xiqh6",
+   "etab": 96,
+   "nom": null,
+   "date": "2027-03-19",
+   "j": [
+    {
+     "d": "2027-03-19",
+     "h1": "16:00",
+     "h2": "19:00"
+    },
+    {
+     "d": "2027-03-20",
+     "h1": "09:00",
+     "h2": "12:00"
+    }
+   ],
+   "note": "Portes ouvertes"
   },
   {
    "id": "pmwcmnrb4",
